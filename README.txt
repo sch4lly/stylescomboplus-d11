@@ -18,14 +18,14 @@ CKEditor or Drupal.
 INSTALLATION
 ------------
 
-Install the CKEditor Styles Combo Plus Block:
+Install the CKEditor Styles Combo Plus:
   Using DRUSH: drush en stylescomboplus
   -or-
   Download it from https://www.drupal.org/project/stylescomboplus and install
   it on your website.
 
 * With Composer *
-  $ composer require 'drupal/stylescomboplus:^1.0'
+  $ composer require 'drupal/stylescomboplus:1.0.x-dev'
 
 CONFIGURATION
 -------------
