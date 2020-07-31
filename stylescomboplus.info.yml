@@ -1,0 +1,10 @@
+name: Styles Combo Plus.
+description: StylesCombo Dropdown for CKEditor with improved handling of images for applying classes.
+type: module
+package: CKEditor
+dependencies:
+  - ckeditor
+ckeditor_stylesheets:
+  - css/stylescomboplus.css
+core: 8.x
+core_version_requirement: ^8 || ^9

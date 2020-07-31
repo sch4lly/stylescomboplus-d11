@@ -1,0 +1,11 @@
+drupal.ckeditor.stylescomboplus.admin:
+  version: VERSION
+  js:
+    js/ckeditor.stylescomboplus.admin.js: {}
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupal.vertical-tabs
+    - core/drupalSettings
+    # Ensure to run after ckeditor/drupal.ckeditor.admin.
+    - ckeditor/drupal.ckeditor.admin
