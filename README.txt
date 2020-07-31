@@ -19,8 +19,6 @@ INSTALLATION
 ------------
 
 Install the CKEditor Styles Combo Plus:
-  Using DRUSH: drush en stylescomboplus
-  -or-
   Download it from https://www.drupal.org/project/stylescomboplus and install
   it on your website.
 
