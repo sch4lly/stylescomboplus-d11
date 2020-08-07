@@ -170,15 +170,17 @@ class StylesComboPlus extends CKEditorPluginBase implements CKEditorPluginConfig
          ];
        }
        $styles_set[] = $configured_style;
-       // @todo Temporary work-around for styles not working for Image Widgets; remove when https://dev.ckeditor.com/ticket/16998 is fixed.
+
+       // @todo Temporary work-around for styles not working for Image Widgets; remove when https://github.com/ckeditor/ckeditor4/issues/1674 is fixed.
        if ($configured_style['element'] === 'img') {
          $styles_set[] = [
-           'name' => $configured_style['name'] . ' Widget',
+           'name' => $configured_style['name'] . ' Image',
            'type' => 'widget',
            'widget' => 'image',
            'attributes' => $configured_style['attributes'],
          ];
        }
+
      }
      return $styles_set;
    }
