@@ -33,7 +33,7 @@ class StylesComboPlus extends CKEditorPluginBase implements CKEditorPluginConfig
    * {@inheritdoc}
    */
    public function getFile() {
-     return drupal_get_path('module', 'stylescomboplus') . '/js/plugins/ckeditor/stylescomboplus/plugin.js';
+     return \Drupal::service('extension.list.module')->getPath('stylescomboplus') . '/js/plugins/ckeditor/stylescomboplus/plugin.js';
    }
 
    /**
